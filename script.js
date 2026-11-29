@@ -97,7 +97,7 @@ const PRODUCTS = [
 
   {
     id: "curry-Tomato",
-    name: "Tomato rice with Fish Curry",
+    name: "Tomato rice with butter garlic salted egg chicken",
     description: "Indian style tomato basmati rice served with fish curry and stir fry vegetables. Boil an egg or two to enjoy with the meal.",
     reheat: "Steam recommended. Microwave for convenience",
     price: 18.8,

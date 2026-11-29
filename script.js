@@ -60,9 +60,9 @@ const PRODUCTS = [
   },
 
   {
-    id: "Soy-chicken",
-    name: "Soy Sauce Chicken Bento",
-    description: "Home cooked chinese soy chicken and vegetables.",
+    id: "salty-sweet",
+    name: "Salty Sweet Bento",
+    description: "Home cooked Malaysian style soy chicken , salty egg prawns and steamed broccoli.",
     reheat: "Steam recommended. Microwave for convenience",
     price: 18.80,
     image: "images/soy.png"

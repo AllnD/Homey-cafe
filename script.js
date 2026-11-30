@@ -46,22 +46,22 @@ const PRODUCTS = [
     name: "Paprikash Pasta with Chicken",
     description: "Hungarian inspired Paprikash cream penne pasta served with steamed chicken for protein.",
     reheat: "Steam recommended. Microwave for convenience",
-    price: 20,
+    price: 22,
     image: "images/paprika.png"
   },
 
   {
     id: "rosemary-pasta",
-    name: "Rosemary Mushroom Chicken Pasta",
+    name: "Rosemary Mushroom Chicken Spaghetti",
     description: "Chef's favourite: Spaghetti in rosemary mushroom chicken cream sauce.",
     reheat: "Steam recommended. Microwave for convenience.",
-    price: 20,
+    price: 21,
     image: "images/Steamed.jpg"
   },
 
   {
     id: "salty-sweet",
-    name: "Salty Sweet Bento",
+    name: "Salty comfort Bento",
     description: "Home cooked Malaysian style soy chicken , salty egg prawns and steamed broccoli.",
     reheat: "Steam recommended. Microwave for convenience",
     price: 18.80,
@@ -70,7 +70,7 @@ const PRODUCTS = [
 
   {
     id: "variety-box",
-    name: "Variety Party Bento",
+    name: "Variety Bento",
     description: "Feeling bored? Then try our variety party bento. A platter of tomato rice, roast potatoes, mix salad, roast chicken with salted egg sauce.",
     reheat: "Microwave and air fry/oven recommended",
     price: 24,

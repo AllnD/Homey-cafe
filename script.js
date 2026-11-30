@@ -97,8 +97,8 @@ const PRODUCTS = [
 
   {
     id: "curry-Tomato",
-    name: "Tomato Rice with Salted Egg Chicken",
-    description: "Fusion Indian style tomato basmati rice served with Malaysian favourite salted egg chicken and stir fry vegetables.",
+    name: "Tomato Rice with Roast Chicken",
+    description: "Indian style tomato basmati rice served with roast chicken and sweet and sour veges.",
     reheat: "Steam recommended. Microwave for convenience",
     price: 18.8,
     image: "images/teriyaki.png"

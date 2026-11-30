@@ -71,7 +71,7 @@ const PRODUCTS = [
   {
     id: "variety-box",
     name: "Variety Party Bento",
-    description: "Feeling bored? Then try our variety party bento. A platter of tomato rice, roast potatoes, mix vege salad, mee goreng basah, roast chicken with mushroom sauce.",
+    description: "Feeling bored? Then try our variety party bento. A platter of tomato rice, roast potatoes, mix salad, roast chicken with salted egg sauce.",
     reheat: "Microwave and air fry/oven recommended",
     price: 24,
     image: "images/kimchi-chicken.png"

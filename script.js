@@ -19,7 +19,7 @@ const PRODUCTS = [
     name: "Nasi Lemak with Curry Chicken",
     description: "Malaysia's number 1 dish. Nasi lemak served with chicken curry and Acar. Prepare fresh cucumber and boiled eggs to have a full nasi lemak experience at home",
     reheat: "Steam or Microwave",
-    price: 19.50, 
+    price: 19.80, 
     image: "images/nasi.png"
   },
 
@@ -46,7 +46,7 @@ const PRODUCTS = [
     name: "Paprikash Pasta with Chicken",
     description: "Hungarian inspired Paprikash cream penne pasta served with steamed chicken for added protein. Pasta sauce contains ground pork.",
     reheat: "Steam recommended. Microwave for convenience",
-    price: 22,
+    price: 22.50,
     image: "images/paprika.png"
   },
 
@@ -55,7 +55,7 @@ const PRODUCTS = [
     name: "Rosemary Mushroom Chicken Spaghetti",
     description: "Chef's favourite: Spaghetti in rosemary mushroom chicken cream sauce.",
     reheat: "Steam recommended. Microwave for convenience.",
-    price: 21,
+    price: 21.50,
     image: "images/Steamed.jpg"
   },
 
@@ -64,7 +64,7 @@ const PRODUCTS = [
     name: "Salty comfort Bento",
     description: "Home cooked Malaysian style soy chicken , salty egg prawns and steamed broccoli.",
     reheat: "Steam recommended. Microwave for convenience",
-    price: 18.80,
+    price: 19.80,
     image: "images/soy.png"
   },
 
@@ -73,7 +73,7 @@ const PRODUCTS = [
     name: "Variety Bento",
     description: "Feeling bored? Then try our variety party bento. A platter of tomato rice, roast potatoes, bread, mix salad, roast chicken with salted egg sauce.",
     reheat: "Microwave and air fry/oven recommended",
-    price: 24,
+    price: 24.50,
     image: "images/kimchi-chicken.png"
   },
 
@@ -109,7 +109,7 @@ const PRODUCTS = [
     name: "Roast Chicken Chop with Mushroom Sauce",
     description: "Roast chicken with mushroom sauce served with roast potatoes, baked beans, apple pie, bread and mix vege salad.",
     reheat: "This meal requires both Microwave and air fryer/oven reheat",
-    price: 24,
+    price: 24.50,
     image: "images/kimchi-chicken.png"
   },
 

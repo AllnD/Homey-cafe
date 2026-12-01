@@ -44,7 +44,7 @@ const PRODUCTS = [
   {
     id: "paprika-chicken",
     name: "Paprikash Pasta with Chicken",
-    description: "Hungarian inspired Paprikash ground pork cream penne pasta served with steamed chicken for protein.",
+    description: "Hungarian inspired Paprikash cream penne pasta served with steamed chicken for added protein. Pasta sauce contains ground pork.",
     reheat: "Steam recommended. Microwave for convenience",
     price: 22,
     image: "images/paprika.png"
@@ -71,7 +71,7 @@ const PRODUCTS = [
   {
     id: "variety-box",
     name: "Variety Bento",
-    description: "Feeling bored? Then try our variety party bento. A platter of tomato rice, roast potatoes, mix salad, roast chicken with salted egg sauce.",
+    description: "Feeling bored? Then try our variety party bento. A platter of tomato rice, roast potatoes, bread, mix salad, roast chicken with salted egg sauce.",
     reheat: "Microwave and air fry/oven recommended",
     price: 24,
     image: "images/kimchi-chicken.png"

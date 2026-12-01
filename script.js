@@ -44,7 +44,7 @@ const PRODUCTS = [
   {
     id: "paprika-chicken",
     name: "Paprikash Pasta with Chicken",
-    description: "Hungarian inspired Paprikash cream penne pasta served with steamed chicken for protein.",
+    description: "Hungarian inspired Paprikash ground pork cream penne pasta served with steamed chicken for protein.",
     reheat: "Steam recommended. Microwave for convenience",
     price: 22,
     image: "images/paprika.png"

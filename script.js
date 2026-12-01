@@ -19,7 +19,7 @@ const PRODUCTS = [
     name: "Nasi Lemak with Curry Chicken",
     description: "Malaysia's number 1 dish. Nasi lemak served with chicken curry and Acar. Prepare fresh cucumber and boiled eggs to have a full nasi lemak experience at home",
     reheat: "Steam or Microwave",
-    price: 19.80, 
+    price: 21.80, 
     image: "images/nasi.png"
   },
 

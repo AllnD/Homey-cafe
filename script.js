@@ -91,7 +91,7 @@ const PRODUCTS = [
     name: "Taco Beef Tomato Rice",
     description: "Mexican inspired beef dish served with Indian style tomato basmati rice with cheese toppings. Only order if you love tomatoes",
     reheat: "Microwave or Oven",
-    price: 19.50,
+    price: 22.50,
     image: "images/kimchi-chicken.png"
   },
 
@@ -100,7 +100,7 @@ const PRODUCTS = [
     name: "Tomato Rice with Roast Chicken",
     description: "Indian style tomato basmati rice served with roast chicken and sweet and sour veges.",
     reheat: "Steam recommended. Microwave for convenience",
-    price: 18.8,
+    price: 21.80,
     image: "images/teriyaki.png"
   },
 

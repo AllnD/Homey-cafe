@@ -118,7 +118,7 @@ const PRODUCTS = [
     name: "Apple pie dessert",
     description: "Available for purchase with any minimum bundle orders. Home baked apple pie served with vanila ice cream.",
     reheat: "Airfryer or Oven to reheat",
-    price: 5.8,
+    price: 6.50,
     image: "images/kimchi-chicken.png"
   }
 

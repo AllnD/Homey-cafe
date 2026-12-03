@@ -61,8 +61,8 @@ const PRODUCTS = [
 
   {
     id: "salty-sweet",
-    name: "Salty comfort Bento",
-    description: "Home cooked Malaysian style soy chicken , salty egg prawns and steamed broccoli.",
+    name: "Roast Pork Bento",
+    description: "Roast Pork in charsiu and five spice flavor. Served with home made chili.",
     reheat: "Steam recommended. Microwave for convenience",
     price: 19.80,
     image: "images/soy.png"
